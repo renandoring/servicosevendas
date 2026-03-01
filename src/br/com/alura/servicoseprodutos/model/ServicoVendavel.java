@@ -1,17 +1,15 @@
 package br.com.alura.servicoseprodutos.model;
 
 public class ServicoVendavel implements Vendavel {
-    private String nameService = "Developer";
-    private double priceService = 80.0;
+    private String nameService;
+    private double priceService = 0;
     private int hourService = 0;
 
     public String getNameService() {
         return nameService;
     }
 
-    public double getPriceService() {
-        return priceService;
-    }
+    public double getPriceService() { return priceService; }
 
     public int getQuantityService() {
         return hourService;
@@ -19,6 +17,12 @@ public class ServicoVendavel implements Vendavel {
 
     public void setQuantityService(int quantityService) {
         this.hourService = quantityService;
+    }
+
+    public ServicoVendavel(String nameService, double priceService, int hourService) {
+        this.nameService = nameService;
+        this.priceService = priceService;
+        this.hourService = hourService;
     }
 
     @Override
@@ -30,5 +34,10 @@ public class ServicoVendavel implements Vendavel {
                 "\nPrice of my services per hour: " + priceService +
                 "\nTotal price of my services: " + receivePriceService);
         return 0;
+    }
+
+    @Override
+    public String toString() {
+        return "Serviço oferecido: " + getNameService() + " Preço do serviço R$: " + getPriceService() + " Valor por hora R$: " + getQuantityService();
     }
 }
