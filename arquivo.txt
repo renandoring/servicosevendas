@@ -1,0 +1,1 @@
+[Serviço oferecido: Programador Preço do serviço R$: 50.0 Valor por hora R$: 10, Serviço oferecido: Front-End Preço do serviço R$: 250.0 Valor por hora R$: 10, Serviço oferecido: Back-End Preço do serviço R$: 150.0 Valor por hora R$: 10]

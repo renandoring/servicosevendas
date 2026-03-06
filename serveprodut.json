@@ -1,0 +1,17 @@
+[
+  {
+    "NameProduct": "Notebook",
+    "PriceProduct": 1250.0,
+    "QuantityProduct": 10
+  },
+  {
+    "NameProduct": "Roteador",
+    "PriceProduct": 1100.0,
+    "QuantityProduct": 10
+  },
+  {
+    "NameProduct": "Impressora",
+    "PriceProduct": 250.0,
+    "QuantityProduct": 10
+  }
+]
